@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Petycja o wsparcie osób w spektrum autyzmu na rynku pracy w Polsce. Dołącz do 2570 sygnatariuszy i domagaj się inkluzywnego rynku pracy!">
+  <meta name="keywords" content="petycja autyzm, wsparcie dla osób w spektrum, aktywizacja zawodowa autyzm, neuroróżnorodność, rynek pracy">
+  <title>Petycja: Wspierajmy osoby w spektrum autyzmu na rynku pracy</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons (for social & UI elements) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Background Glows -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-container">
+      <a href="#" class="logo">
+        <svg viewBox="0 0 100 50" class="logo-svg" aria-label="Logo - Nieskończoność">
+          <path d="M25,25 C35,10 50,40 60,25 C70,10 85,25 75,37 C65,50 50,20 40,25 C30,30 15,35 25,25 Z" fill="none" stroke="url(#logo-grad)" stroke-width="6" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00f2fe" />
+              <stop offset="50%" stop-color="#7f00ff" />
+              <stop offset="100%" stop-color="#ffd700" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">Spektrum<span class="highlight">Pracy</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Otwórz menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">O petycji</a>
+        <a href="#stories" class="nav-link">Nasze Historie</a>
+        <a href="#action" class="nav-link">Jak pomóc</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Kontakt</a>
+        <button class="btn btn-primary nav-cta" id="nav-cta-btn">Podpisz apel</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="badge fade-in">
+            <span class="badge-dot"></span>
+            <span class="badge-text"><span id="hero-badge-count">2570</span> osób już podpisało!</span>
+          </div>
+          <h1 class="hero-title fade-in delay-1">
+            Wspierajmy osoby w spektrum autyzmu na <span class="gradient-text">rynku pracy</span>
+          </h1>
+          <p class="hero-desc fade-in delay-2">
+            Jesteśmy grupą osób w spektrum autyzmu, które doświadczają wykluczenia na rynku pracy. Zebraliśmy już 2570 podpisów pod apelem o dostosowanie procesów rekrutacyjnych i utworzenie centrów wsparcia. Dołącz do nas!
+          </p>
+          <div class="hero-actions fade-in delay-3">
+            <button class="btn btn-gradient btn-lg trigger-sign-modal">
+              <i class="fa-solid fa-pen-nib"></i> Podpisz petycję
+            </button>
+            <a href="#about" class="btn btn-outline btn-lg">
+              Dowiedz się więcej <i class="fa-solid fa-arrow-down"></i>
+            </a>
+          </div>
+          <!-- Live Stats Widget -->
+          <div class="hero-stats fade-in delay-4">
+            <div class="stat-item">
+              <span class="stat-num" id="stat-signatures">2570</span>
+              <span class="stat-label">Podpisów</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">5000</span>
+              <span class="stat-label">Cel apelu</span>
+            </div>
+            <div class="stat-progress-container">
+              <div class="stat-progress-bar" id="progress-bar" style="width: 51.4%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual fade-in">
+          <div class="image-wrapper">
+            <img src="assets/hero.png" alt="Ilustracja neuroróżnorodności i inkluzywnego rynku pracy z motywem nieskończoności" class="hero-img">
+            <div class="glass-card floating-card">
+              <i class="fa-solid fa-circle-check text-success"></i>
+              <div>
+                <h4>Cel: MRPiPS</h4>
+                <p>Petycja trafi do Ministerstwa Rodziny i Polityki Społecznej</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-padding" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">O petycji</span>
+          <h2 class="section-title">Dlaczego ta petycja jest ważna?</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-content glass-card">
+            <h3>Bariery, z którymi się mierzymy</h3>
+            <p>
+              Osoby w spektrum autyzmu w Polsce spotykają się z barierami na rynku pracy – mimo że mają wysokie kompetencje, są zdeterminowane i chcą pracować. Tradycyjne procesy rekrutacyjne, oparte na intuicji społecznej i nienazwanych regułach, nie są dostosowane do naszych potrzeb.
+            </p>
+            <p>
+              Brakuje systemowego wsparcia (takiego jak dedykowane doradztwo zawodowe czy asysta), a pracodawcy rzadko rozumieją specyfikę neuroatypowości, co prowadzi do marnowania ogromnego potencjału ludzkiego.
+            </p>
+
+            <div class="benefits-box">
+              <h4>Dlaczego inkluzywność się opłaca?</h4>
+              <ul class="benefits-list">
+                <li>
+                  <i class="fa-solid fa-circle-check gradient-icon"></i>
+                  <span><strong>Pracodawcy zyskują:</strong> Osoby w spektrum są lojalne, dokładne, świetne w analizowaniu danych, wyszukiwaniu wzorców i nieszablonowym myśleniu.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check gradient-icon"></i>
+                  <span><strong>Społeczeństwo zyskuje:</strong> Mniejsze bezrobocie, niższe koszty pomocy socjalnej oraz niezależność finansową dorosłych samorzeczników.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Postulates / Demands -->
+          <div class="postulates-container">
+            <h3>Nasze główne postulaty</h3>
+            <div class="postulate-card">
+              <div class="postulate-num">1</div>
+              <div class="postulate-content">
+                <h4>Dostosowanie procesów rekrutacyjnych</h4>
+                <p>Wprowadzenie jasnych wytycznych rekrutacyjnych w instytucjach publicznych oraz firmach korzystających ze środków PFRON.</p>
+              </div>
+            </div>
+
+            <div class="postulate-card">
+              <div class="postulate-num">2</div>
+              <div class="postulate-content">
+                <h4>Utworzenie Centrów Wsparcia</h4>
+                <p>Stworzenie dedykowanych punktów doradztwa zawodowego, pomocy psychologicznej i treningów funkcjonowania społecznego dla dorosłych.</p>
+              </div>
+            </div>
+
+            <div class="postulate-card">
+              <div class="postulate-num">3</div>
+              <div class="postulate-content">
+                <h4>Neuroatypowa opieka zdrowotna</h4>
+                <p>Zapewnienie wsparcia psychologicznego i psychiatrycznego dostosowanego do specyficznych potrzeb osób w spektrum.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Global Examples -->
+        <div class="international-examples">
+          <h3 class="text-center">Przykłady ze świata – to działa!</h3>
+          <div class="examples-grid">
+            <div class="example-card glass-card">
+              <div class="flag-icon"><span class="flag-emoji">🇩🇰</span> Dania</div>
+              <div class="percentage-box">60%</div>
+              <p>zatrudnienia osób w spektrum autyzmu dzięki państwowym programom wsparcia i współpracy z sektorem prywatnym.</p>
+            </div>
+            <div class="example-card glass-card">
+              <div class="flag-icon"><span class="flag-emoji">🇸🇪</span> Szwecja</div>
+              <div class="percentage-box">50%</div>
+              <p>zatrudnionych dorosłych w spektrum poprzez system trenerów pracy i subsydiowane staże dostosowawcze.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Story Section -->
+    <section class="stories-section section-padding" id="stories">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Nasze Historie</span>
+          <h2 class="section-title">Pokazać ludzką twarz problemu</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="stories-grid">
+          <!-- Main Story Card -->
+          <div class="story-main glass-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <div class="story-body">
+              <h3>Droga przez labirynt rekrutacji</h3>
+              <p>
+                Przez lata starałem się o pracę w sektorze IT. Choć moje umiejętności techniczne były bez zarzutu, odpadałem na rozmowach rekrutacyjnych z powodu trudności z odczytywaniem niejasnych intencji rekruterów i "mowy ciała". Dopiero udział w projektach takich jak <strong>Auticon</strong> czy <strong>AsperIT</strong> otworzył mi drzwi. Tam ocenia się to, co potrafię, a nie to, jak sprawnie potrafię prowadzić small talk.
+              </p>
+              <p>
+                Niestety, takie inicjatywy to wciąż kropla w morzu potrzeb. Grid Dynamics oraz inne firmy technologiczne zaczynają dostrzegać nasz potencjał, ale bez systemowych zmian na poziomie państwowym, tysiące wybitnych umysłów w Polsce będzie skazanych na izolację i bezrobocie. Petycja ta powstała z głębokiej frustracji, ale i z nadziei na normalność.
+              </p>
+              <span class="author">— Marcin, programista i samorzecznik</span>
+            </div>
+          </div>
+
+          <!-- Secondary Quotes -->
+          <div class="stories-list">
+            <div class="story-quote-card glass-card">
+              <p>"Dla mnie rozmowa kwalifikacyjna to koszmar. Pytanie 'Gdzie widzisz siebie za 5 lat?' budzi panikę. Potrzebujemy zadań próbnych, a nie testów z psychologii społecznej."</p>
+              <span class="author">— Anna, analityk danych</span>
+            </div>
+            <div class="story-quote-card glass-card">
+              <p>"Dzięki asyście i jasnym komunikatom w pracy, w ciągu 6 miesięcy awansowałem. Pracodawca zyskał lojalnego pracownika, który nie popełnia błędów w Excelu."</p>
+              <span class="author">— Tomasz, specjalista ds. logistyki</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Take Action Section -->
+    <section class="action-section section-padding" id="action">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Działaj teraz</span>
+          <h2 class="section-title">Jak możesz pomóc?</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="action-grid">
+          <div class="action-card glass-card glow-teal">
+            <div class="action-icon"><i class="fa-solid fa-file-signature"></i></div>
+            <h3>1. Podpisz petycję</h3>
+            <p>Twój podpis to bezpośredni głos w walce o sprawiedliwe szanse na zatrudnienie dla osób neuroatypowych w Polsce.</p>
+            <button class="btn btn-gradient trigger-sign-modal">Podpisz teraz</button>
+          </div>
+
+          <div class="action-card glass-card glow-violet">
+            <div class="action-icon"><i class="fa-solid fa-share-nodes"></i></div>
+            <h3>2. Udostępnij dalej</h3>
+            <p>Nagłośnij sprawę w swoich mediach społecznościowych. Pokażmy politykom i pracodawcom, że jest nas wielu!</p>
+            <div class="share-buttons">
+              <button class="btn-share" id="share-facebook" aria-label="Udostępnij na Facebooku"><i class="fa-brands fa-facebook-f"></i></button>
+              <button class="btn-share" id="share-linkedin" aria-label="Udostępnij na LinkedIn"><i class="fa-brands fa-linkedin-in"></i></button>
+              <button class="btn-share" id="share-twitter" aria-label="Udostępnij na Twitterze/X"><i class="fa-brands fa-x-twitter"></i></button>
+              <button class="btn-share" id="share-copy" aria-label="Skopiuj link do strony"><i class="fa-solid fa-link"></i></button>
+            </div>
+          </div>
+
+          <div class="action-card glass-card glow-gold">
+            <div class="action-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+            <h3>3. Wspieraj organizacje</h3>
+            <p>Pomóż fundacjom, które na co dzień walczą o prawa i adaptację zawodową osób w spektrum autyzmu.</p>
+            <div class="org-links">
+              <a href="https://synapsis.org.pl" target="_blank" rel="noopener" class="org-link">Fundacja SYNAPSIS <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="https://jim.org" target="_blank" rel="noopener" class="org-link">Fundacja JiM <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="https://akcjademokracja.pl" target="_blank" rel="noopener" class="org-link">Akcja Demokracja <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding" id="faq">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">FAQ</span>
+          <h2 class="section-title">Często zadawane pytania</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="faq-accordion-container">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Dlaczego ta petycja jest ważna?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Bo osoby w spektrum autyzmu spotykają się z barierami na rynku pracy – mimo że mają umiejętności i chcą pracować. Obecny system rekrutacji i brak asysty zawodowej nie odpowiada na nasze potrzeby, co skazuje wiele zdolnych osób na bezrobocie.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Co zyskam, podpisując petycję?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Twój podpis bezpośrednio wspiera walkę o sprawiedliwy i dostępny rynek pracy w Polsce. Każdy dodatkowy głos zwiększa siłę nacisku w negocjacjach z Ministerstwem Rodziny, Pracy i Polityki Społecznej.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Jak mogę pomóc poza podpisaniem petycji?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Możesz udostępnić tę stronę w swoich mediach społecznościowych (Facebook, LinkedIn, Twitter), wspierać finansowo lub wolontariacko organizacje partnerskie (np. Fundację SYNAPSIS) lub dołączyć do naszej społeczności na dedykowanej grupie wsparcia.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Czy petycja jest legalna?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Tak! Składanie petycji jest gwarantowanym prawem obywatelskim w Polsce na mocy Artykułu 63 Konstytucji Rzeczypospolitej Polskiej. Wszystkie zebrane podpisy zostaną oficjalnie przekazane do Kancelarii Ministerstwa Rodziny, Pracy i Polityki Społecznej.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section section-padding" id="blog">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Blog & Wiedza</span>
+          <h2 class="section-title">Edukacja i Aktualności</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="blog-grid">
+          <!-- Article 1 -->
+          <article class="blog-card glass-card">
+            <div class="blog-meta">
+              <span class="blog-date"><i class="fa-regular fa-calendar"></i> 28 czerwca 2026</span>
+              <span class="blog-tag">Dobre praktyki</span>
+            </div>
+            <h3 class="blog-title">Model duński: Jak Dania osiągnęła 60% zatrudnienia osób w spektrum?</h3>
+            <p class="blog-excerpt">
+              Analizujemy systemowe rozwiązania z Kopenhagi. Kluczem do sukcesu okazały się elastyczne formy zatrudnienia, wsparcie mentorów oraz certyfikacja firm przyjaznych neuroróżnorodności.
+            </p>
+            <a href="#" class="blog-more-btn">Czytaj artykuł <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="blog-card glass-card">
+            <div class="blog-meta">
+              <span class="blog-date"><i class="fa-regular fa-calendar"></i> 15 czerwca 2026</span>
+              <span class="blog-tag">Poradnik</span>
+            </div>
+            <h3 class="blog-title">Inkluzywna rekrutacja w praktyce – wskazówki dla działów HR</h3>
+            <p class="blog-excerpt">
+              Jak zmienić proces rekrutacyjny, aby nie wykluczać osób w spektrum autyzmu? Praktyczne wskazówki dotyczące rezygnacji ze skomplikowanych pytań behawioralnych na rzecz zadań próbnych.
+            </p>
+            <a href="#" class="blog-more-btn">Czytaj artykuł <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="blog-card glass-card">
+            <div class="blog-meta">
+              <span class="blog-date"><i class="fa-regular fa-calendar"></i> 5 czerwca 2026</span>
+              <span class="blog-tag">Wydarzenia</span>
+            </div>
+            <h3 class="blog-title">Spotkanie w Ministerstwie – relacja z naszych rozmów</h3>
+            <p class="blog-excerpt">
+              Delegacja reprezentująca naszą petycję spotkała się z przedstawicielami Departamentu Rynku Pracy. Przedstawiliśmy nasze postulaty i omówiliśmy możliwości pilotażowego programu asystenckiego.
+            </p>
+            <a href="#" class="blog-more-btn">Czytaj artykuł <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Kontakt</span>
+          <h2 class="section-title">Masz pytania? Skontaktuj się z nami!</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card">
+            <h3>Napisz do nas</h3>
+            <p>Chcesz dołączyć do naszej inicjatywy, podzielić się swoją historią lub zadać pytanie? Napisz bezpośrednio na nasz adres mailowy lub skontaktuj się w mediach społecznościowych.</p>
+            
+            <div class="contact-methods">
+              <div class="contact-method">
+                <i class="fa-solid fa-envelope gradient-icon"></i>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:kontakt@wsparcie-dla-autyzmu.pl">kontakt@wsparcie-dla-autyzmu.pl</a>
+                </div>
+              </div>
+              
+              <div class="contact-method">
+                <i class="fa-solid fa-users gradient-icon"></i>
+                <div>
+                  <h4>Nasza społeczność</h4>
+                  <p>Dołącz do grupy wsparcia na Facebooku</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#" class="social-link" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+
+          <div class="contact-form-container glass-card">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Imię i Nazwisko</label>
+                <input type="text" id="contact-name" name="name" required placeholder="np. Jan Kowalski">
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Adres E-mail</label>
+                <input type="email" id="contact-email" name="email" required placeholder="np. jan@domena.pl">
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Treść wiadomości</label>
+                <textarea id="contact-message" name="message" rows="5" required placeholder="Jak możemy Ci pomóc?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-gradient btn-full">Wyślij wiadomość <i class="fa-regular fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="logo-text">Spektrum<span class="highlight">Pracy</span></span>
+        <p>Inicjatywa na rzecz równego i przyjaznego rynku pracy dla osób w spektrum autyzmu w Polsce.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">O petycji</a>
+        <a href="#stories">Historie</a>
+        <a href="#action">Działaj</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 SpektrumPracy.pl. Wszelkie prawa zastrzeżone. Stworzono przez samorzeczników.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sign Petition Modal -->
+  <div class="modal-overlay" id="sign-modal" aria-hidden="true" role="dialog">
+    <div class="modal glass-card">
+      <button class="modal-close" id="close-modal" aria-label="Zamknij okno"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header">
+        <h3>Podpisz apel do MRPiPS</h3>
+        <p>Twój głos ma znaczenie. Wypełnij poniższe dane, aby dodać swój podpis do petycji.</p>
+      </div>
+      <form id="petition-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="pet-name">Imię *</label>
+            <input type="text" id="pet-name" required placeholder="np. Jan">
+          </div>
+          <div class="form-group">
+            <label for="pet-surname">Nazwisko *</label>
+            <input type="text" id="pet-surname" required placeholder="np. Kowalski">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="pet-email">Adres E-mail *</label>
+          <input type="email" id="pet-email" required placeholder="np. jan.kowalski@email.com">
+          <span class="input-tip">Twój e-mail nie będzie publicznie widoczny.</span>
+        </div>
+        <div class="form-group">
+          <label for="pet-city">Miejscowość</label>
+          <input type="text" id="pet-city" placeholder="np. Warszawa">
+        </div>
+        <div class="form-group">
+          <label for="pet-comment">Komentarz (opcjonalnie)</label>
+          <textarea id="pet-comment" rows="3" placeholder="Dlaczego popierasz tę sprawę?"></textarea>
+        </div>
+        <div class="form-checkbox">
+          <input type="checkbox" id="pet-agree" required>
+          <label for="pet-agree">Zgadzam się na przekazanie mojego imienia, nazwiska i miejscowości do Ministerstwa Rodziny, Pracy i Polityki Społecznej w ramach tej petycji. *</label>
+        </div>
+        <button type="submit" class="btn btn-gradient btn-full btn-lg">Złóż podpis <i class="fa-solid fa-check"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- App Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
