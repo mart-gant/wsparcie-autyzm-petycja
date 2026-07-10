@@ -241,16 +241,45 @@ document.addEventListener('DOMContentLoaded', () => {
     const submitBtn = contactForm.querySelector('button[type="submit"]');
     const originalBtnText = submitBtn.innerHTML;
     
+    const name = document.getElementById('contact-name').value;
+    const email = document.getElementById('contact-email').value;
+    const message = document.getElementById('contact-message').value;
+    
     submitBtn.disabled = true;
     submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Wysyłanie...';
     
-    setTimeout(() => {
+    fetch('https://formsubmit.co/ajax/martgant@gmail.com', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify({
+        "Imię i Nazwisko": name,
+        "Email nadawcy": email,
+        "Wiadomość": message,
+        _subject: 'Nowa wiadomość ze strony SpektrumPracy.pl',
+        _cc: 'marcin-gantkowski@outlook.com',
+        _captcha: 'false'
+      })
+    })
+    .then(response => {
+      if (!response.ok) {
+        throw new Error('Błąd wysyłania');
+      }
+      return response.json();
+    })
+    .then(data => {
       submitBtn.disabled = false;
       submitBtn.innerHTML = originalBtnText;
       contactForm.reset();
-      
       showToast('Wiadomość wysłana! Skontaktujemy się z Tobą wkrótce.');
-    }, 1000);
+    })
+    .catch(error => {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalBtnText;
+      showToast('Wystąpił błąd podczas wysyłania wiadomości. Spróbuj ponownie.', 'error');
+    });
   });
   
   // --- Sharing & Social Media Integrations ---
